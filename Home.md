@@ -6,3 +6,7 @@ levelup_project wiki에 오신 것을 환영합니다!
 [1단계 api docs](https://documenter.getpostman.com/view/38758680/2sAXxLBZCU)
 
 [2단계 api docs](https://documenter.getpostman.com/view/38758680/2sAXxLDahH)
+
+[3단계 api docs](https://documenter.getpostman.com/view/38758680/2sAXxTcWjg)
+
+[4단계 api docs](https://documenter.getpostman.com/view/38758680/2sAXxV6VwX)
